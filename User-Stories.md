@@ -73,37 +73,37 @@
     * I can click "Delete" to permanently delete a song I have posted.
       * So that when I realize I used the wrong file I can change it to the correct file.
 
-## Albums
+## Playlists
 
-### Create Albums
+### Create Playlists
 
 * As a logged in user, I want to be able to post new songs.
-  * When I'm on the `/new-album` page:
-    * I can write and submit a new album.
-      * So that I can share my albums with my friends.
+  * When I'm on the `/new-playlist` page:
+    * I can write and submit a new playlist.
+      * So that I can share my playlists with my friends.
 
-### Viewing Songs
+### Viewing Playlists
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most popular albums.
-  * When I'm on the `/albums` page:
-    * I can view the ten most popular albums.
-      * So that I can listen to albums.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most popular playlists.
+  * When I'm on the `/playlists` page:
+    * I can view the ten most popular playlists.
+      * So that I can listen to playlists.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific album and its associated artist and songs.
-  * When I'm on the `/albums/:id` page:
-    * I can listen to the album, as well as see the associated artist and songs.
-      * So that I can read and see the details of the specific album I am looking at.
+* As a logged in _or_ logged out user, I want to be able to view a specific playlist and its associated songs.
+  * When I'm on the `/playlists/:id` page:
+    * I can listen to the playlist, as well as see the associated songs.
+      * So that I can read and see the details of the specific playlist I am looking at.
 
-### Updating Albums
+### Updating Playlists
 
-* As a logged in user, I want to be able to edit my album by clicking an Edit button associated with the album anywhere that album appears.
-  * When I'm on the `/albums`, `/albums/:id`, or `/users/:id/albums` pages:
+* As a logged in user, I want to be able to edit my album by clicking an Edit button associated with the playlist anywhere that playlist appears.
+  * When I'm on the `/playlists`, `/playlists/:id`, or `/users/:id/playlists` pages:
     * I can click "Edit" to make permanent changes to albums I have posted.
-      * So that I can fix any errors I make in my albums.
+      * So that I can fix any errors I make in my playlists.
 
-### Deleting Albums
+### Deleting Playlists
 
 * As a logged in user, I want to be able to delete my albums by clicking a Delete button associated with the song anywhere that album appears.
-  * When I'm on the `/albums`, `/albums/:id`, or `/users/:id/albums` pages:
-    * I can click "Delete" to permanently delete an album I have posted.
-      * So that when I realize I used the songs or album title I can change it to the correct song or title.
+  * When I'm on the `/playlists`, `/playlists/:id`, or `/users/:id/playlists` pages:
+    * I can click "Delete" to permanently delete an playlist I have created.
+      * So that when I realize I used the wrong songs or title I can change it to the correct songs or title.
