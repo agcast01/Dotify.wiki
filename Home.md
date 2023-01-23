@@ -1,9 +1,9 @@
 # Welcome to the Dotify wiki!
 
-## Database Schema
+## [Database Schema](https://github.com/agcast01/Dotify/wiki/Database-Schema)
 
-## User Stories
+## [User Stories](https://github.com/agcast01/Dotify/wiki/User-Stories)
 
-## Wireframes
+## [Wireframes](https://github.com/agcast01/Dotify/wiki/Wireframes)
 
-## Features
+## [Features](https://github.com/agcast01/Dotify/wiki/Features)
